@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Art Inspiration Cards",
+  "description": "An interactive art prompt selector with 3D card flips, creative challenges, a built-in sketching canvas, and Apple Freeform direct integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
